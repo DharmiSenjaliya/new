@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Solution | Modern SaaS Landing Page</title>
+
+    <!-- Meta Tags for SEO -->
+    <meta name="description"
+        content="Design and launch your premium e-commerce store with our high-converting solution. Bento grid layouts, glassmorphism UI, and lightning-fast performance.">
+    <meta name="keywords" content="ecommerce, shopify alternative, saas, landing page, startup, web design">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- AOS-like Scroll Animations Library (optional, but I'll implement a simple one) -->
+
+</head>
+
+<body>
+    <!-- Background Gradients -->
+    <div class="bg-gradient-orb orb-1"></div>
+    <div class="bg-gradient-orb orb-2"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="#home" class="logo">
+                <img src="logo.png" alt="E-Commerce Flow Logo">
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#sales-flow">Reference Flow</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#sales-flow" class="btn btn-primary">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Home Section (Intro) -->
+    <section id="home" class="hero container reveal">
+        <span class="hero-tag">2.0 Version Released Now</span>
+        <h1>The Next Generation of <br><span class="gradient-text">E-Commerce</span> Experience.</h1>
+        <p>Stop losing customers to slow, outdated stores. Build a high-performance, premium shopping experience that
+            converts like crazy.</p>
+        <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Start Selling <i data-lucide="arrow-right"></i></a>
+            <a href="#" class="btn btn-outline" id="heroEnqBtn">Any Enquiry</a>
+        </div>
+    </section>
+
+    <!-- Problem & Solution Section (Bento Theme) -->
+    <!-- <section id="features" class="container">
+        <div class="section-header reveal">
+            <h2>Modern Problems <br><span class="gradient-text">Need Modern Solutions</span></h2>
+            <p>Don't let legacy tech hold back your revenue.</p>
+        </div>
+
+        <div class="bento-grid">
+
+            <div class="bento-item glass glass-hover reveal delay-1 bento-2x1 prob-card">
+                <i data-lucide="clock" style="color: #ff453a;"></i>
+                <h3>Slow Load Times</h3>
+                <p>Most platforms take 3-5s to load. Studies show you lose 7% of conversions for every 1-second delay.
+                </p>
+            </div>
+
+            <div class="bento-item glass glass-hover reveal delay-2 bento-2x1 sol-card">
+                <i data-lucide="zap" style="color: #30d158;"></i>
+                <h3>Instant Load Speeds</h3>
+                <p>Our edge-first infrastructure ensures your store loads in under 500ms, anywhere in the world.</p>
+            </div>
+
+            <div class="bento-item glass glass-hover reveal delay-1 bento-2x2">
+                <i data-lucide="layout"></i>
+                <h3>Mobile-First Bento Design</h3>
+                <p>A shopping experience that feels like a native app. Fully responsive bento grid layouts optimized for
+                    conversion on every screen size.</p>
+                <div
+                    style="margin-top: 24px; height: 120px; background: rgba(255,255,255,0.05); border-radius: 12px; border: 1px dashed var(--border-glass);">
+                </div>
+            </div>
+
+           
+            <div class="bento-item glass glass-hover reveal delay-2">
+                <i data-lucide="bar-chart-3"></i>
+                <h3>Real-time Analytics</h3>
+                <p>Track your sales, stock, and visitors in real-time with our zero-latency dashboard.</p>
+            </div>
+
+            
+            <div class="bento-item glass glass-hover reveal delay-3">
+                <i data-lucide="shield-check"></i>
+                <h3>Secure Checkouts</h3>
+                <p>Enterprise-grade security with Stripe integration for 100% safe transactions.</p>
+            </div>
+        </div>
+    </section>
+
+    </section> -->
+
+    <!-- About Us Section -->
+    <section id="about" class="container about-section">
+        <div class="about-grid">
+            <div class="reveal">
+                <span class="hero-tag" style="margin-bottom: 20px;">Our Identity</span>
+                <h2 style="font-size: 56px; line-height: 1.1; margin-bottom: 24px;">Driven by Innovation, <br><span
+                        class="gradient-text">Built for Growth.</span></h2>
+                <p style="font-size: 18px; color: var(--text-muted); margin-bottom: 32px;">At E-Commerce Flow, we are a
+                    team of visionary developers and designers dedicated to empowering the next generation of online
+                    entrepreneurs. Our mission is to bridge the gap between complex technology and seamless user
+                    experience.</p>
+
+                <div class="about-stats">
+                    <div class="stat-item glass reveal delay-1">
+                        <h4>10K+</h4>
+                        <p>Active Stores</p>
+                    </div>
+                    <div class="stat-item glass reveal delay-2">
+                        <h4>$2B+</h4>
+                        <p>GMV Processed</p>
+                    </div>
+                    <div class="stat-item glass reveal delay-3">
+                        <h4>99.9%</h4>
+                        <p>Uptime Rate</p>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal delay-2">
+                <div class="glass about-mission" style="padding: 40px; border-color: var(--accent-purple);">
+                    <i data-lucide="target"
+                        style="width: 48px; height: 48px; color: var(--neon-purple); margin-bottom: 24px;"></i>
+                    <h3 style="font-size: 28px; margin-bottom: 16px;">Our Vision</h3>
+                    <p style="color: var(--text-muted);">To democratize premium digital experiences by providing tools
+                        that were once only available to tech giants. We believe every business deserves a fast,
+                        beautiful, and secure storefront.</p>
+                    <hr style="margin: 32px 0; border: 0; border-top: 1px solid var(--border-glass);">
+                    <div style="display: flex; gap: 16px; align-items: center;">
+                        <i data-lucide="award" style="color: var(--neon-blue);"></i>
+                        <span>Won 'Best SaaS Design 2026'</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="container">
+        <div class="section-header reveal">
+            <h2>Scale Your <span class="gradient-text">Revenue</span></h2>
+            <p>Transparent pricing that grows with your business.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Tier 1 -->
+            <div class="pricing-card glass reveal delay-1">
+                <h3>Starter</h3>
+                <div class="price">$29<span>/mo</span></div>
+                <ul class="features-list">
+                    <li><i data-lucide="check"></i> 1 Storefront</li>
+                    <li><i data-lucide="check"></i> 100 Products</li>
+                    <li><i data-lucide="check"></i> Basic Analytics</li>
+                    <li><i data-lucide="check"></i> Standard Support</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width: 100%; justify-content: center;">Choose
+                    Starter</a>
+            </div>
+
+            <!-- Tier 2 -->
+            <div class="pricing-card glass delay-2">
+                <h3>Growth Pro</h3>
+                <div class="price">$79<span>/mo</span></div>
+                <ul class="features-list">
+                    <li><i data-lucide="check"></i> 3 Storefronts</li>
+                    <li><i data-lucide="check"></i> Unlimited Products</li>
+                    <li><i data-lucide="check"></i> Advanced Analytics</li>
+                    <li><i data-lucide="check"></i> Priority Support</li>
+                    <li><i data-lucide="check"></i> Custom Domain</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width: 100%; justify-content: center;">Choose
+                    Growth</a>
+            </div>
+
+            <!-- Tier 3 -->
+            <div class="pricing-card glass reveal delay-3">
+                <h3>Enterprise</h3>
+                <div class="price">$199<span>/mo</span></div>
+                <ul class="features-list">
+                    <li><i data-lucide="check"></i> Unlimited Stores</li>
+                    <li><i data-lucide="check"></i> Custom Integrations</li>
+                    <li><i data-lucide="check"></i> 24/7 Dedicated Agent</li>
+                    <li><i data-lucide="check"></i> API Access</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width: 100%; justify-content: center;">Contact
+                    Sales</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Reference Sales Flow Section -->
+    <section id="sales-flow" class="container reveal">
+        <div class="section-header">
+            <h2>The <span class="gradient-text">Reference Flow</span></h2>
+            <p>Our selling process inspired by industry leaders.</p>
+        </div>
+
+        <div class="slider-wrapper">
+            <div class="flow-slider" id="flowSlider">
+                <!-- Flow 1 -->
+                <div class="slider-item glass reveal delay-1">
+                    <div style="border-radius: 20px; overflow: hidden; border: 1px solid var(--border-glass);">
+                        <img src="1.png" alt="Flow 1" style="width: 100%; display: block;">
+                    </div>
+                </div>
+                <!-- Flow 2 -->
+                <div class="slider-item glass reveal delay-2">
+                    <div style="border-radius: 20px; overflow: hidden; border: 1px solid var(--border-glass);">
+                        <img src="2.png" alt="Flow 2" style="width: 100%; display: block;">
+                    </div>
+                </div>
+                <!-- Flow 3 -->
+                <div class="slider-item glass reveal delay-3">
+                    <div style="border-radius: 20px; overflow: hidden; border: 1px solid var(--border-glass);">
+                        <img src="3.png" alt="Flow 3" style="width: 100%; display: block;">
+                    </div>
+                </div>
+                <!-- Flow 4 -->
+                <div class="slider-item glass reveal delay-1">
+                    <div style="border-radius: 20px; overflow: hidden; border: 1px solid var(--border-glass);">
+                        <img src="4.png" alt="Flow 4" style="width: 100%; display: block;">
+                    </div>
+                </div>
+                <!-- Flow 5 -->
+                <div class="slider-item glass reveal delay-1">
+                    <div style="border-radius: 20px; overflow: hidden; border: 1px solid var(--border-glass);">
+                        <img src="5.png" alt="Flow 5" style="width: 100%; display: block;">
+                    </div>
+                </div>
+                <!-- Flow 6 -->
+                <div class="slider-item glass reveal delay-1">
+                    <div style="border-radius: 20px; overflow: hidden; border: 1px solid var(--border-glass);">
+                        <img src="6.png" alt="Flow 6" style="width: 100%; display: block;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Navigation -->
+            <div class="slider-controls">
+                <button class="slider-btn prev" onclick="moveSlider(-1)"><i data-lucide="chevron-left"></i></button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-btn next" onclick="moveSlider(1)"><i data-lucide="chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="container why-section">
+        <div class="why-grid">
+            <div class="why-item reveal delay-1">
+                <i data-lucide="globe" style="font-size: 40px; color: var(--neon-blue); margin-bottom: 20px;"></i>
+                <h4>Global Reach</h4>
+                <p>Sell to anyone, anywhere, with automatic currency conversion and taxes.</p>
+            </div>
+            <div class="why-item reveal delay-2">
+                <i data-lucide="smartphone"
+                    style="font-size: 40px; color: var(--neon-purple); margin-bottom: 20px;"></i>
+                <h4>App-like Experience</h4>
+                <p>Progressive Web App support means your store works offline too.</p>
+            </div>
+            <div class="why-item reveal delay-3">
+                <i data-lucide="smile" style="font-size: 40px; color: #30d158; margin-bottom: 20px;"></i>
+                <h4>99.9% Happy Users</h4>
+                <p>Trusted by over 10,000+ businesses globally to power their stores.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="container">
+        <div class="section-header reveal">
+            <h2>Loved by <span class="gradient-text">Developers & Owners</span></h2>
+            <p>Hear from people who transformed their businesses.</p>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card glass reveal delay-1">
+                <p>"The bento-style design has increased our conversion rate by 34% in just two weeks. Highly
+                    recommend!"</p>
+                <div class="user-info">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?fit=crop&w=100&h=100"
+                        alt="Sarah J" class="user-img">
+                    <div>
+                        <strong>Sarah Jenkins</strong>
+                        <p style="font-size: 12px; color: var(--text-muted);">CEO, StyleHub</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass reveal delay-2">
+                <p>"I've used Shopify and Magento, but this platform is on another level when it comes to performance
+                    and UI."</p>
+                <div class="user-info">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?fit=crop&w=100&h=100"
+                        alt="Michael K" class="user-img">
+                    <div>
+                        <strong>Michael King</strong>
+                        <p style="font-size: 12px; color: var(--text-muted);">Founder, TechGear</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card glass reveal delay-3">
+                <p>"The setup was incredibly easy. We were up and running with a premium looking store in less than 2
+                    hours."</p>
+                <div class="user-info">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?fit=crop&w=100&h=100"
+                        alt="Emma L" class="user-img">
+                    <div>
+                        <strong>Emma Lindquist</strong>
+                        <p style="font-size: 12px; color: var(--text-muted);">Marketing Director, Bloom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact & WhatsApp Section -->
+    <section id="contact" class="container contact-section reveal">
+        <div>
+            <h2 style="font-size: 56px; line-height: 1; margin-bottom: 24px;">Let's Build Your <br><span
+                    class="gradient-text">Dream Website.</span></h2>
+            <p style="font-size: 18px; color: var(--text-muted); margin-bottom: 32px;">Fill out the form or reach out
+                directly via WhatsApp for a personalized demo.</p>
+
+            <div style="display: flex; flex-direction: column; gap: 32px;">
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <div
+                        style="width: 50px; height: 50px; background: rgba(191,90,242,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(191,90,242,0.2);">
+                        <i data-lucide="mail" style="color: var(--neon-purple); width: 24px;"></i>
+                    </div>
+                    <div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 4px;">Email Us</p>
+                        <span style="font-weight: 600;">hello@commerceflow.io</span>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <div
+                        style="width: 50px; height: 50px; background: rgba(94,92,230,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(94,92,230,0.2);">
+                        <i data-lucide="phone" style="color: var(--neon-blue); width: 24px;"></i>
+                    </div>
+                    <div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 4px;">Call Us</p>
+                        <span style="font-weight: 600;">+91 63552 28748</span>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <div
+                        style="width: 50px; height: 50px; background: rgba(48, 209, 88, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(48, 209, 88, 0.2);">
+                        <i data-lucide="map-pin" style="color: #30d158; width: 24px;"></i>
+                    </div>
+                    <div>
+                        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 4px;">Visit Office</p>
+                        <span style="font-weight: 600;">Waghodia, Gujarat, India</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <form id="whatsappForm" class="contact-form glass reveal delay-2">
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label>Industry</label>
+                <input type="text" id="industry" placeholder="Fashion, Electronics, etc.">
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea id="message" rows="4" placeholder="How can we help you grow?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; height: 56px;">
+                Connect on WhatsApp <i data-lucide="phone"></i>
+            </button>
+        </form>
+    </section>
+
+    <!-- Floating Enquiry Button -->
+    <div class="floating-enq" id="enqBtn">
+        <i data-lucide="message-square"></i>
+    </div>
+
+    <!-- Quick Enquiry Popup (Glassmorphism) -->
+    <div class="enq-popup glass" id="enqPopup">
+        <div class="popup-header">
+            <h3>Quick Enquiry</h3>
+            <div class="close-popup" id="closeEnq">
+                <i data-lucide="x"></i>
+            </div>
+        </div>
+        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 20px;">Interested in our platform? Ask us
+            anything instantly.</p>
+        <div class="form-group" style="margin-bottom: 12px;">
+            <input type="text" id="qName" placeholder="Your Name">
+        </div>
+        <div class="form-group" style="margin-bottom: 12px;">
+            <textarea id="qMsg" rows="3" placeholder="What's your question?"></textarea>
+        </div>
+        <button class="btn btn-primary" style="width: 100%; justify-content: center;" onclick="sendQuickWA()">
+            Connect on WhatsApp <i data-lucide="zap"></i>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="container reveal">
+        <div class="footer-grid">
+            <!-- Brand & Newsletter -->
+            <div class="footer-brand">
+                <a href="#" class="logo" style="margin-bottom: 24px; display: block;">
+                    <img src="logo.png" alt="E-Commerce Flow Logo" class="footer-logo">
+                </a>
+                <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 24px;">Transforming digital retail
+                    through high-performance engineering. Join 10,000+ brands succeeding with E-Commerce Flow.</p>
+                <div class="newsletter glass">
+                    <input type="email" placeholder="Email Address">
+                    <button class="btn btn-primary" style="padding: 8px 16px; border-radius: 8px;">Join</button>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 style="margin-bottom: 24px; font-size: 16px; color: var(--text-main);">Project</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home Intro</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#pricing">Pricing Plans</a></li>
+                    <li><a href="#sales-flow">Reference Flow</a></li>
+                </ul>
+            </div>
+
+            <!-- Support & Contact -->
+            <div>
+                <h4 style="margin-bottom: 24px; font-size: 16px; color: var(--text-main);">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#contact">Contact Support</a></li>
+                    <li><a href="#contact">WhatsApp Chat</a></li>
+                    <li><a href="#">Documentation</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="footer-contact">
+                <h4 style="margin-bottom: 24px; font-size: 16px; color: var(--text-main);">Contact Us</h4>
+                <p><i data-lucide="phone" style="width: 14px;"></i> +91 63552 28748</p>
+                <p><i data-lucide="mail" style="width: 14px;"></i> hello@commerceflow.io</p>
+                <p><i data-lucide="map-pin" style="width: 14px;"></i> Waghodia, Gujarat</p>
+
+                <div class="social-strip" style="margin-top: 24px;">
+                    <a href="https://www.instagram.com/"><i data-lucide="instagram"></i></a>
+                    <a href="https://www.facebook.com/"><i data-lucide="facebook"></i></a>
+                    <a href="https://www.twitter.com/"><i data-lucide="twitter"></i></a>
+                    <a href="https://www.linkedin.com/"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+                <p>&copy; 2026 E-Commerce Flow. Premium E-commerce Solutions.</p>
+                <div style="display: flex; gap: 24px;">
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Simple Reveal Animation on Scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Add CSS for visible state
+        const style = document.createElement('style');
+        style.innerHTML = `
+            .reveal.visible {
+                opacity: 1 !important;
+                transform: translateY(0) !important;
+            }
+        `;
+        document.head.appendChild(style);
+
+        // WhatsApp Integration
+        document.getElementById('whatsappForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const industry = document.getElementById('industry').value;
+            const msg = document.getElementById('message').value;
+
+            const whatsappNumber = "1234567890"; // Replace with actual number
+            const text = `Hello! My name is ${name}. I am in the ${industry} industry. ${msg}`;
+            const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+            window.open(url, '_blank');
+        });
+
+        // Pricing Card Selection
+        const pricingCards = document.querySelectorAll('.pricing-card');
+        pricingCards.forEach(card => {
+            card.addEventListener('click', function () {
+                pricingCards.forEach(c => c.classList.remove('selected'));
+                this.classList.add('selected');
+            });
+        });
+
+        // Quick Enquiry Popup
+        const enqBtn = document.getElementById('enqBtn');
+        const heroEnqBtn = document.getElementById('heroEnqBtn');
+        const enqPopup = document.getElementById('enqPopup');
+        const closeEnq = document.getElementById('closeEnq');
+
+        const openPopup = () => {
+            enqPopup.classList.add('active');
+        };
+
+        enqBtn.addEventListener('click', openPopup);
+        heroEnqBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            openPopup();
+        });
+
+        closeEnq.addEventListener('click', () => {
+            enqPopup.classList.remove('active');
+        });
+
+        // Flow Slider Logic
+        const slider = document.getElementById('flowSlider');
+        const dotsContainer = document.getElementById('sliderDots');
+        const originalItems = document.querySelectorAll('.slider-item');
+        let currentIndex = 0;
+        let autoPlayInterval;
+
+        // Clone first few items for smooth scrolling of last images
+        const clonesToAppend = 3;
+        for (let i = 0; i < clonesToAppend; i++) {
+            const clone = originalItems[i].cloneNode(true);
+            slider.appendChild(clone);
+        }
+        // Re-initialize icons for clones
+        if (window.lucide) lucide.createIcons();
+
+        const allItems = document.querySelectorAll('.slider-item');
+
+        // Create Dots based on original items
+        originalItems.forEach((_, index) => {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (index === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(index));
+            dotsContainer.appendChild(dot);
+        });
+
+        function updateDots() {
+            document.querySelectorAll('.dot').forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentIndex);
+            });
+        }
+
+        function moveSlider(direction) {
+            const itemCount = originalItems.length;
+            currentIndex += direction;
+
+            if (currentIndex >= itemCount) currentIndex = 0;
+            if (currentIndex < 0) currentIndex = itemCount - 1;
+
+            const itemWidth = allItems[0].offsetWidth + 32;
+            slider.scrollTo({ left: currentIndex * itemWidth, behavior: 'smooth' });
+            updateDots();
+            resetAutoPlay();
+        }
+
+        function goToSlide(index) {
+            currentIndex = index;
+            const itemWidth = allItems[0].offsetWidth + 32;
+            slider.scrollTo({ left: currentIndex * itemWidth, behavior: 'smooth' });
+            updateDots();
+            resetAutoPlay();
+        }
+
+        // Sync dots on manual scroll
+        slider.addEventListener('scroll', () => {
+            const itemWidth = allItems[0].offsetWidth + 32;
+            const newIndex = Math.round(slider.scrollLeft / itemWidth);
+            if (newIndex < originalItems.length && newIndex !== currentIndex) {
+                currentIndex = newIndex;
+                updateDots();
+            }
+        });
+
+        function startAutoPlay() {
+            autoPlayInterval = setInterval(() => {
+                moveSlider(1);
+            }, 3000);
+        }
+
+        function resetAutoPlay() {
+            clearInterval(autoPlayInterval);
+            startAutoPlay();
+        }
+
+        startAutoPlay();
+
+        // Pause autoplay on mouse hover
+        slider.addEventListener('mouseenter', () => clearInterval(autoPlayInterval));
+        slider.addEventListener('mouseleave', () => startAutoPlay());
+
+        function sendQuickWA() {
+            const name = document.getElementById('qName').value || 'Guest';
+            const msg = document.getElementById('qMsg').value || 'I would like to know more about E-Commerce Flow.';
+            const waNumber = "916355228748";
+            const text = `Quick Enquiry from ${name}: ${msg}`;
+            window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+    </script>
+</body>
+
+</html>
